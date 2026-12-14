@@ -246,6 +246,7 @@ f.addEventListener('submit',function(v){v.preventDefault();var m=i.value.trim();
   if(r&&r.ok){f.hidden=true;ok.hidden=false;ok.querySelector('button').focus()}
   else{e.textContent=r&&r.error=='email'?d.dataset.bad:d.dataset.err}
  }).catch(function(){e.textContent=d.dataset.err}).then(function(){b.disabled=false;b.textContent=t})});
-ok.querySelector('button').addEventListener('click',function(){d.close()});})();
+ok.querySelector('button').addEventListener('click',function(){d.close()});
+if(location.hash=='#beta'){d.showModal();setTimeout(function(){i.focus()},30)}})();
 </script>
 </body></html>
